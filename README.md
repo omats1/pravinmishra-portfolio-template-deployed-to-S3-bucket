@@ -40,3 +40,17 @@ Add this line (example):
 ```
 
 ✅ This proof must be visible in your browser screenshot submission.
+
+## Task 3 Evidence — Dynamic Deployment Date
+
+### Requirement
+The footer must display a dynamic deployment date to ensure the portfolio reflects the most recent version.
+
+### Implementation
+I implemented **Option A (Client-side JS)**. Instead of hardcoding the date, the system now pulls the current date from the user's browser.
+
+**Code Snippet:**
+```javascript
+const now = new Date();
+const options = { day: '2-digit', month: 'short', year: 'numeric' };
+document.getElementById('deployDate').textContent = now.toLocaleDateString('en-GB', options);
